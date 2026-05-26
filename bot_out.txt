@@ -1,0 +1,6 @@
+{"username": "Biznesnazoratbot", "event": "bot_starting", "level": "info", "timestamp": "2026-05-25T11:28:20.406539Z"}
+{"event": "database_tables_created", "level": "info", "timestamp": "2026-05-25T11:28:20.465404Z"}
+{"event": "restaurant_scheduler_setup", "level": "info", "timestamp": "2026-05-25T11:28:20.497071Z"}
+{"event": "scheduler_started", "level": "info", "timestamp": "2026-05-25T11:28:20.500712Z"}
+{"shop_count": 1, "event": "daily_shop_summary_sent", "level": "info", "timestamp": "2026-05-25T16:00:01.081410Z"}
+{"event": "zero_sales_check_done", "level": "info", "timestamp": "2026-05-25T17:00:01.084165Z"}

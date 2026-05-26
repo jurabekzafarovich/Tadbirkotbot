@@ -1,0 +1,5 @@
+{"username": "Biznesnazoratbot", "event": "bot_starting", "level": "info", "timestamp": "2026-05-26T04:53:08.931251Z"}
+{"event": "database_tables_created", "level": "info", "timestamp": "2026-05-26T04:53:08.987220Z"}
+{"event": "restaurant_scheduler_setup", "level": "info", "timestamp": "2026-05-26T04:53:08.992535Z"}
+{"event": "daily_summary_scheduler_setup", "level": "info", "timestamp": "2026-05-26T04:53:08.992745Z"}
+{"event": "scheduler_started", "level": "info", "timestamp": "2026-05-26T04:53:08.994012Z"}
